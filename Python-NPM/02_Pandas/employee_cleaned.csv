@@ -1,0 +1,9 @@
+EmpID,Name,Department,City,Salary,Age,Experience,SalaryCategory
+101,Rahul,IT,Hyderabad,50000.0,22.0,1,High
+102,Priya,HR,Chennai,42000.0,23.0,2,Low
+103,Ravi,IT,Hyderabad,48166.666666666664,24.0,3,Low
+104,Anjali,Sales,Bengaluru,45000.0,23.0,1,Low
+105,Kiran,HR,Hyderabad,40000.0,21.0,1,Low
+106,Sneha,Sales,Chennai,52000.0,25.0,4,High
+107,Arjun,IT,Hyderabad,60000.0,26.0,5,High
+108,Meena,HR,Bengaluru,48166.666666666664,22.0,2,Low
